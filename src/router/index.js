@@ -12,7 +12,7 @@ const routes = [
     path: '/show_data',
     name: 'show_data', 
     component: () => import( '../views/Show_date.vue')
-  }
+  },
 ]
 
 const router = createRouter({
